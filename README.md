@@ -1,54 +1,51 @@
-📱 iPhone/Apple Website Clone (Static)
-A static, HTML and CSS-based recreation of a typical Apple product landing page design (like for the iPhone or AirPods). This project aims to replicate the signature minimalist aesthetic, large product visuals, and dual call-to-action buttons found on Apple's marketing pages.
+# 🍎 iPhone/Apple Website Clone (Static)
 
-Note: This is a static, desktop-first clone built exclusively with HTML and CSS. It is not intended to be responsive and does not include any JavaScript interactivity.
+A static, HTML and CSS-based recreation of a typical Apple product landing page design (like for the iPhone or AirPods). This project aims to replicate the signature **minimalist aesthetic**, **large product visuals**, and **dual call-to-action buttons** found on Apple's marketing pages.
 
-✨ Project Highlights
-Apple Aesthetic: Successfully captures the clean, high-contrast, and minimalist design language characteristic of Apple's product pages.
+---
 
-Large, Impactful Visuals: Utilizes large, centered images (iPhone 17 Pro, iPhone Air) to dominate the hero sections, mirroring Apple's focus on product photography.
+## ✨ Project Overview
 
-Modular Grid Layout: Features product sections organized into a simple, effective grid (like the side-by-side display of the iPhone 17 and AirPods Pro 3, and the Watch models).
+This project successfully captures the clean, high-contrast, and elegant design language characteristic of Apple's product pages. It serves as an excellent demonstration of achieving complex, visually appealing layouts using only native web technologies.
 
-Dual Call-to-Action: Each product section includes the standard "Learn More" and "Buy" buttons.
+### 🌟 Highlights
 
-Pure HTML & CSS: A demonstration of layout and styling precision using only native web technologies.
+* **Apple Aesthetic:** Successfully captures the clean, high-contrast, and minimalist design language characteristic of Apple's product pages.
+* **Large, Impactful Visuals:** Utilizes large, centered images (`iPhone 17 Pro`, `iPhone Air`) to dominate the hero sections, mirroring Apple's focus on product photography.
+* **Modular Grid Layout:** Features product sections organized into a simple, effective grid (like the side-by-side display of the `iPhone 17` and `AirPods Pro 3`, and the Watch models).
+* **Dual Call-to-Action:** Each product section includes the standard **"Learn More"** and **"Buy"** buttons.
 
-💻 Technologies Used
-HTML5: For the page structure, navigation, and content organization.
+---
 
-CSS3: For all styling, typography, layout, and visual placement.
+## 💻 Technologies Used
 
-🛠️ Setup and Installation
-This is a static project, requiring no backend or specialized tools to run.
+| Technology | Purpose |
+| :--- | :--- |
+| **HTML5** | Page structure, navigation, and content organization. |
+| **CSS3** | All styling, typography, layout, and visual placement. |
 
-Clone the repository (or download the files):
+**Pure HTML & CSS:** A demonstration of layout and styling precision using only native web technologies.
 
-git clone [repository-link]
-Navigate to the project directory:
+---
 
-Bash
+## 🛠️ Setup and Installation
 
-cd your-repo-name
-Launch the site: Open the index.html file in any web browser.
+This is a **static project**, requiring no backend, build steps, or specialized tools to run.
 
-📁 Project Structure
-.
-├── index.html          # Main page structure with all product sections
-├── style.css           # All CSS for styling and layout
-└── README.md           # This README file
-⚠️ Important Note on Design
-This project is a faithful recreation of the visual design and is intentionally non-responsive. Viewing this on mobile or smaller screens will likely result in:
+1.  **Clone the repository** (or download the files):
 
-Horizontal scrolling.
+    ```bash
+    git clone [repository-link]
+    ```
 
-Clipped or misaligned elements.
+2.  **Navigate to the project directory:**
 
-This was built to showcase a specific static layout on a standard desktop viewport.
+    ```bash
+    cd your-repo-name
+    ```
 
-💡 Customization
-Content: Text (product names, taglines, link names) can be modified directly in index.html.
+3.  **Launch the site:** Open the `index.html` file in any web browser.
 
-Imagery: Replace the images in the assets/ folder with your own high-quality product shots.
+---
 
-Styling: Adjust the style.css file to modify color schemes, fonts, or spacing.
+## 📁 Project Structure
